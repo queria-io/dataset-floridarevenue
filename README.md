@@ -47,3 +47,43 @@ Protected home address information can include location coordinates.
 The provenance test checks identifiers, ZIP format, credit, source URLs,
 archive and projection digests, placement and agreement between geometry
 and coordinate fields. It does not verify redactions or building accuracy.
+
+## Manual Queria build
+
+Only a manual run on main can use the shared workflow. The job requests a
+private catalog and checks its visibility before downloading any projection.
+Merging a pull request does not upload a dataset. Never pass signed URLs as
+workflow inputs, commit them or print them to a terminal.
+
+From a reviewed checkout of main with GitHub CLI access to Actions secrets
+and R2 read access (R2_ENDPOINT, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY),
+run the following in a trusted shell. The first command replaces PTO_INPUTS
+with links to the pinned objects valid for one hour. It does not send R2
+signing credentials to GitHub. Start the build promptly.
+
+```sh
+uv run --no-project --with boto3==1.45.11 python sign_inputs.py
+gh workflow run sync.yml --ref main -f approved=true
+```
+
+After the run, delete the expired input bundle with
+`gh secret delete PTO_INPUTS --repo queria-io/dataset-floridarevenue`.
+Check the catalog count against inventory.json. For this snapshot the
+expected counts are 1,575,188 rows, 14 counties and 14 archive hashes.
+
+## Distribution review
+
+The [Florida Department of Revenue](https://www.floridarevenue.com/property/Pages/DataPortal_RequestAssessmentRollGISData.aspx)
+describes confidentiality exclusions and immediate GIS downloads. Its
+statement about tax rolls alone cannot verify every historical GIS file.
+[Florida Statutes §119.071(4)(d)](https://www.flsenate.gov/Laws/Statutes/2026/119.071)
+distinguishes public property identifiers from an association with
+protected personal information in county records. This projection excludes
+owner names and mailing contacts. Do not join it to identify protected owners.
+
+In [Microdecisions v. Skinner](https://2dca.flcourts.gov/content/download/248128/opinion/2D03-3346.pdf)
+the court rejected the Collier County property appraiser's copyright claim
+over the public GIS maps at issue. This supports reuse of public parcel facts.
+Before enabling bulk commercial distribution, check for separate rights or
+notices in each original archive and current corrections to the 2026Ppar
+release. The projection hashes verify integrity, not these source conditions.
