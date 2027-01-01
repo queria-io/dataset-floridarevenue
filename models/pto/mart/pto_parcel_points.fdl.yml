@@ -1,0 +1,64 @@
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: pto.parcel_points
+title:
+  en: Florida Department of Revenue parcel centers
+  ja: フロリダ州歳入局の区画代表点
+description:
+  en: 2026Ppar. Selected situs addresses and parcel centers in 14 of 67 counties.
+    These coordinates do not identify buildings. Credit Florida Department of Revenue
+    and county property appraisers. Review protected-address exclusions before release.
+  ja: 2026Ppar版、全67郡のうち14郡の所在地と区画代表点。建物位置の精度は保証されません。出典はフロリダ州歳入局と各郡の資産評価官。公開前に保護対象住所の除外確認が必要です。
+primary_key:
+- county_code
+- source_id
+sources:
+- pto
+columns:
+- name: county_code
+  title:
+    en: County code
+- name: source_id
+  title:
+    en: Source id
+- name: house_number
+  title:
+    en: House number
+- name: street_name
+  title:
+    en: Street name
+- name: county_name
+  title:
+    en: County name
+- name: situs_city
+  title:
+    en: Situs city
+- name: postal_code
+  title:
+    en: Postal code
+- name: longitude
+  title:
+    en: Longitude
+- name: latitude
+  title:
+    en: Latitude
+- name: geometry
+  title:
+    en: Geometry
+- name: placement
+  title:
+    en: Placement
+- name: provider
+  title:
+    en: Provider
+- name: revision
+  title:
+    en: Revision
+- name: source_url
+  title:
+    en: Source url
+- name: source_sha256
+  title:
+    en: Source sha256
+- name: projection_sha256
+  title:
+    en: Projection sha256

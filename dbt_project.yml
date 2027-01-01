@@ -1,0 +1,18 @@
+name: floridarevenue
+version: 1.0.0
+vars:
+  public_names: true
+profile: floridarevenue
+model-paths:
+- models
+test-paths:
+- tests
+macro-paths:
+- macros
+- shared/macros
+clean-targets:
+- target
+- dbt_packages
+models:
+  floridarevenue:
+    +materialized: table
