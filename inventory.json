@@ -1,0 +1,114 @@
+[
+  {
+    "county_code": "12005",
+    "revision": "2026Ppar",
+    "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/bay_2026Ppar.zip",
+    "source_sha256": "e4ba8ff10a90a8bac80f42e4198789011befeb7011d30c6f1016e29c7738afef",
+    "projection_sha256": "55049baa98f85667229eafdb0f336be206b95afae0d93f8d7d1b3f862ded9ae9",
+    "expected_rows": 117556
+  },
+  {
+    "county_code": "12011",
+    "revision": "2026Ppar",
+    "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/broward_2026Ppar.zip",
+    "source_sha256": "4235fa52207acc30a24d5c8c67980da8d55493be8ef249b7d08c69ea3dfc1f7a",
+    "projection_sha256": "d49427b128dd034266e14889da6eda5b194ec429eca2e854cd40e010a0c90f98",
+    "expected_rows": 596247
+  },
+  {
+    "county_code": "12021",
+    "revision": "2026Ppar",
+    "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/collier_2026Ppar.zip",
+    "source_sha256": "1f785fbfc92b75b054052ac1ee8a83971266feb7646f47d7b7091d801a1933f5",
+    "projection_sha256": "5f795c2fd475ae05591b5058e7f5ecf186e6292a640d827192fda95e624c429b",
+    "expected_rows": 213594
+  },
+  {
+    "county_code": "12031",
+    "revision": "2026Ppar",
+    "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/duval_2026Ppar.zip",
+    "source_sha256": "ba461d7ef298801fe50fd28a880c2504e5afdcaff9384c6bf8521f9556963244",
+    "projection_sha256": "5d112dc69fa7bcfb2c78a42cf42309b062af7afe58fa03b82e0effdd185a41fb",
+    "expected_rows": 372158
+  },
+  {
+    "county_code": "12039",
+    "revision": "2026Ppar",
+    "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/gadsden_2026Ppar.zip",
+    "source_sha256": "d51199d426b3063e2b4b0520a65443a1bd91b2eb62aace35c3fbb675ba8f7066",
+    "projection_sha256": "8f2ef9ed3bb3879010dbdee5119b6983d2742a4f92a103172d8a58d82ebd51c5",
+    "expected_rows": 18745
+  },
+  {
+    "county_code": "12043",
+    "revision": "2026Ppar",
+    "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/glades_2026Ppar.zip",
+    "source_sha256": "b719c08bcc3abbf26eebafb61e02a92cffb94e388c91285d2abad6122f4beb57",
+    "projection_sha256": "bc58a8b1ee894942a8612a2a3eed8dc4339796b85a21961bfdff5dfc913272d7",
+    "expected_rows": 6972
+  },
+  {
+    "county_code": "12049",
+    "revision": "2026Ppar",
+    "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/hardee_2026Ppar.zip",
+    "source_sha256": "f816d4a479c824d7ca548459da34309dc20b3dae6808d6d81308f9b17d292343",
+    "projection_sha256": "411480101f56de59746845862a69db41847953f6b2c9d58f04d6b0478442aaa5",
+    "expected_rows": 10142
+  },
+  {
+    "county_code": "12067",
+    "revision": "2026Ppar",
+    "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/lafayette_2026Ppar.zip",
+    "source_sha256": "09e1a907584f4a8172d7204fe434ad41d650f66ca88e45cd9d86a42e01ec1858",
+    "projection_sha256": "a3aa4cca25c7af115e7092e6bf74dc010e24a6f3d2b5055cc98b9dfb7c25094e",
+    "expected_rows": 3882
+  },
+  {
+    "county_code": "12073",
+    "revision": "2026Ppar",
+    "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/leon_2026Ppar.zip",
+    "source_sha256": "a437c993e51b9bbf43b94b5906b57e087c1a88c3fb9fa6cb7df78faa8e6e66bb",
+    "projection_sha256": "3fc72d1d489caee9dae13e702699ce2a7750a631b238ecdcc6a6b66aabbb62f6",
+    "expected_rows": 100172
+  },
+  {
+    "county_code": "12075",
+    "revision": "2026Ppar",
+    "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/levy_2026Ppar.zip",
+    "source_sha256": "4895bcda16d181ae99262ff878acf99f3f6c231b3bc46980826c52bc80becc56",
+    "projection_sha256": "6f3c882ef1518fed7d8f38bb766f2480c8d958b8c01419e7037402241629aef9",
+    "expected_rows": 13921
+  },
+  {
+    "county_code": "12077",
+    "revision": "2026Ppar",
+    "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/liberty_2026Ppar.zip",
+    "source_sha256": "376eb1558d8bf201320b491f93a12edf84a109a61dea18d2fb1dd69fdb1bfc65",
+    "projection_sha256": "5497d7c92576a397eb4e69b9d3a267c645be3e1c7bdcd33532993eb79fb70a12",
+    "expected_rows": 3049
+  },
+  {
+    "county_code": "12093",
+    "revision": "2026Ppar",
+    "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/okeechobee_2026Ppar.zip",
+    "source_sha256": "4b0c61cd54ddaa08e24d957277acb0c152e4a098934e2e72d1bd8ae24ddbe2bd",
+    "projection_sha256": "1d266cd72b859bc91fc71b7bc84ec0284fd988fc3d83dbced2b0d1e37f484e17",
+    "expected_rows": 26900
+  },
+  {
+    "county_code": "12113",
+    "revision": "2026Ppar",
+    "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/santarosa_2026Ppar.zip",
+    "source_sha256": "0fee938d72de6fb39cd7cb50e090a481dfe4f3be9746af9f182e9679de8a8aa5",
+    "projection_sha256": "f36c134962b38821ffd0019bc14301ddb8dc40205e8fc7501b9d30c900718e89",
+    "expected_rows": 73977
+  },
+  {
+    "county_code": "12121",
+    "revision": "2026Ppar",
+    "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/suwannee_2026Ppar.zip",
+    "source_sha256": "2514c1f5d819b60896591faa61b884d7c8fb368dca45ede4b5fc475b46f77a5c",
+    "projection_sha256": "76ff817f042a112af806801d2509bb93b1452482b02613e77164da9f196d32e0",
+    "expected_rows": 17873
+  }
+]

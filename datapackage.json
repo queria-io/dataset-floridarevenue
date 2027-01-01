@@ -1,0 +1,48 @@
+{
+  "name": "floridarevenue",
+  "title": {
+    "en": "Florida Department of Revenue parcel centers",
+    "ja": "フロリダ州歳入局の区画代表点"
+  },
+  "description": {
+    "en": "2026Ppar. Selected situs addresses and parcel centers in 14 of 67 counties. These coordinates do not identify buildings. Credit Florida Department of Revenue and county property appraisers. Review protected-address exclusions before release.",
+    "ja": "2026Ppar版、全67郡のうち14郡の所在地と区画代表点。建物位置の精度は保証されません。出典はフロリダ州歳入局と各郡の資産評価官。公開前に保護対象住所の除外確認が必要です。"
+  },
+  "topics": {
+    "en": [
+      "Florida",
+      "Parcels"
+    ],
+    "ja": [
+      "フロリダ州",
+      "区画"
+    ]
+  },
+  "language": "en",
+  "spatial_coverage": [
+    "US"
+  ],
+  "licenses": [
+    {
+      "id": "source-terms",
+      "title": "Florida public records and source terms under review",
+      "url": "https://floridarevenue.com/property/Pages/DataPortal_RequestAssessmentRollGISData.aspx",
+      "commercial_use": false,
+      "share_alike": false,
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "pto",
+      "title": "Florida Department of Revenue, Property Tax Oversight",
+      "url": "https://floridarevenue.com/property/Pages/DataPortal_RequestAssessmentRollGISData.aspx"
+    }
+  ],
+  "$schema": "https://fdl.queria.io/schemas/dataset/v1.json",
+  "fdl:dbt": {
+    "manifest": "target/manifest.json",
+    "sql": true
+  },
+  "fdl:id": "01a2d394-c0ea-7fe0-8e83-8fb1794ea757"
+}
