@@ -1,0 +1,22 @@
+name: Apply private Florida snapshot
+on:
+  workflow_dispatch:
+    inputs:
+      approved:
+        description: Apply reviewed county projections to the private catalog
+        required: true
+        type: boolean
+        default: false
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main' && inputs.approved
+    permissions:
+      contents: read
+      id-token: write
+    uses: queria-io/dataset-shared/.github/workflows/sync.yml@main
+    secrets:
+      DATASET_ENV: ${{ secrets.PTO_INPUTS }}
+    with:
+      dataset_name: floridarevenue
+      create_dataset: private
+      timeout_minutes: 60
